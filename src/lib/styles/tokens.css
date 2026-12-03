@@ -1,0 +1,21 @@
+:root {
+  color-scheme: light;	
+    /*colors*/
+    --color-paper: ;
+    --color-ink: ;
+    --color-muted: ;
+    --color-accent: ;
+    /*fonts*/
+    --font-display: ;
+    --font-body: ;
+    --font-mono: ;
+    /*spacing*/
+    --content-width: ;
+    --page-padding: ;
+    --space-small: ;
+    --space-medium: ;
+    --space-large: ;
+    --space-section: ;
+}
+
+
