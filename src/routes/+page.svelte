@@ -11,7 +11,7 @@
   <title>kotangent.dev</title>
   <meta
     name="description"
-    content="the personal website of kotangent."
+    content="the personal website and portfolio of kotangent."
   />  
 </svelte:head>
 
@@ -41,7 +41,6 @@
 
   main {
     display: grid;
-    place-items: enter;
     padding: 2rem;
 
     background-image:
