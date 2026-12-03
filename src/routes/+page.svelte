@@ -23,7 +23,8 @@
       {#each sections as section}
         <a href={section.href}>{section.label}</a>
       {/each}
-    </nav>  
+    </nav> 
+  </div>
 </main>
 
 <style>
