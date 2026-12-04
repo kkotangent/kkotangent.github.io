@@ -2,7 +2,7 @@
   const sections = [
     { label: "about", href: "/about" },
     { label: "projects", href: "/projects" },
-    { label: "blog", href: "/blog" }, 
+    { label: "writing", href: "/writing" }, 
     { label: "contact", href: "/contact" },
   ];
 </script>
