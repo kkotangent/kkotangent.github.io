@@ -8,10 +8,10 @@
 </script>
 
 <svelte:head>
-  <title> about | kotangent.dev </title>
+  <title>about | kotangent.dev</title>
   <meta 
     name="description"
-    content="about me | the personal website and portfolio of kotangent."
+    content="about me | kotangent.dev, the personal website and portfolio of kotangent"
   />
 </svelte:head>
 
